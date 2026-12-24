@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/JoyJam-Relaxing-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/JoyJam-Relaxing-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**JoyJam** — Fun Relaxing Games - Play & Learn!
+**JoyJam** — Jogos divertidos e relaxantes - Jogue e aprenda!
 
-[**⬇ Download JoyJam APK**](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases/download/v15/JoyJam-v15.apk) · [Todas as versões](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases) · [Site](https://wireonweblabs.netlify.app/app/joyjam)
+[**⬇ Baixar JoyJam APK**](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases/download/v15/JoyJam-v15.apk) · [Todas as versões](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases) · [Site](https://wireonweblabs.netlify.app/app/joyjam)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="JoyJam banner" />
@@ -22,11 +22,11 @@
 
 ## Recursos
 
-- **Diverse Interactive Library:** Access over 50 unique mini-games, with fresh content added regularly to keep the experience engaging.
-- **Educational Foundations:** Activities focus on developing early cognitive skills, including basic mathematics, logic, focus, and artistic creativity.
-- **Accessible Navigation:** Simple, friendly touch layouts that are easy for learners to understand and navigate independently.
-- JoyJam: Relaxing Mini-Games Hub Welcome to JoyJam — a dedicated mobile platform filled with engaging, educational mini-games for learners!
-- JoyJam offers a comprehensive collection of over 50 fun mini-games designed to entertain while supporting early user development.
+- **Biblioteca Interativa Diversificada:** Acesse mais de 50 minijogos exclusivos, com novos conteúdos adicionados regularmente para manter a experiência envolvente.
+- **Fundações Educacionais:** As atividades se concentram no desenvolvimento de habilidades cognitivas iniciais, incluindo matemática básica, lógica, foco e criatividade artística.
+- **Navegação Acessível:** Layouts de toque simples e amigáveis ​​que são fáceis para os alunos entenderem e navegarem de forma independente.
+- JoyJam: Hub de minijogos relaxantes Bem-vindo ao JoyJam - uma plataforma móvel dedicada repleta de minijogos educacionais envolventes para alunos!
+- JoyJam oferece uma coleção abrangente de mais de 50 minijogos divertidos projetados para entreter e, ao mesmo tempo, apoiar o desenvolvimento inicial do usuário.
 
 ## Como instalar
 
@@ -39,4 +39,4 @@
 
 Criado por [WireonwebLabs](https://wireonweblabs.netlify.app) · Suporte: wireonweblabs@gmail.com
 
-<sub>Palavras-chave: joyjam, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Palavras-chave: alegria, casuais e esportivos, jogos android, jogos para celular, baixar apk</sub>

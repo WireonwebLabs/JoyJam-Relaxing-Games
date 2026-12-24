@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/JoyJam-Relaxing-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/JoyJam-Relaxing-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**JoyJam** — Fun Relaxing Games - Play & Learn!
+**JoyJam** — 楽しいリラックスゲーム - 遊んで学ぼう！
 
-[**⬇ Download JoyJam APK**](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases/download/v15/JoyJam-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/joyjam)
+[**⬇ JoyJam APK をダウンロード**](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases/download/v15/JoyJam-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/joyjam)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="JoyJam banner" />
@@ -22,11 +22,11 @@
 
 ## 主な機能
 
-- **Diverse Interactive Library:** Access over 50 unique mini-games, with fresh content added regularly to keep the experience engaging.
-- **Educational Foundations:** Activities focus on developing early cognitive skills, including basic mathematics, logic, focus, and artistic creativity.
-- **Accessible Navigation:** Simple, friendly touch layouts that are easy for learners to understand and navigate independently.
-- JoyJam: Relaxing Mini-Games Hub Welcome to JoyJam — a dedicated mobile platform filled with engaging, educational mini-games for learners!
-- JoyJam offers a comprehensive collection of over 50 fun mini-games designed to entertain while supporting early user development.
+- **多様なインタラクティブライブラリ:** 50種類以上のユニークなミニゲームにアクセスできます。体験を楽しく保つために、新しいコンテンツが定期的に追加されます。
+- **教育財団:** 活動は、基礎的な算数、論理、集中力、芸術的創造力など、早期の認知能力を育むことに重点を置いています。
+- **アクセシビリティ対応のナビゲーション:** 学習者が理解しやすく、自力で操作しやすい、シンプルで使いやすいタッチレイアウト。
+- JoyJam：リラックスできるミニゲームハブJoyJamへようこそ。JoyJamは、学習者向けの楽しくてためになるミニゲームが満載の専用モバイルプラットフォームです！
+- JoyJamは、早期のユーザー発達をサポートしながら楽しめるように設計された50種類以上の楽しいミニゲームを幅広く揃えています。
 
 ## インストール方法
 

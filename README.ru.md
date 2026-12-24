@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/JoyJam-Relaxing-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/JoyJam-Relaxing-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**JoyJam** — Fun Relaxing Games - Play & Learn!
+**JoyJam** — Веселые расслабляющие игры – играйте и учитесь!
 
-[**⬇ Download JoyJam APK**](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases/download/v15/JoyJam-v15.apk) · [Все версии](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/joyjam)
+[**⬇ Скачать JoyJam APK**](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases/download/v15/JoyJam-v15.apk) · [Все версии](https://github.com/WireonwebLabs/JoyJam-Relaxing-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/joyjam)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="JoyJam banner" />
@@ -22,11 +22,11 @@
 
 ## Возможности
 
-- **Diverse Interactive Library:** Access over 50 unique mini-games, with fresh content added regularly to keep the experience engaging.
-- **Educational Foundations:** Activities focus on developing early cognitive skills, including basic mathematics, logic, focus, and artistic creativity.
-- **Accessible Navigation:** Simple, friendly touch layouts that are easy for learners to understand and navigate independently.
-- JoyJam: Relaxing Mini-Games Hub Welcome to JoyJam — a dedicated mobile platform filled with engaging, educational mini-games for learners!
-- JoyJam offers a comprehensive collection of over 50 fun mini-games designed to entertain while supporting early user development.
+- **Разнообразная интерактивная библиотека:** Получите доступ к более чем 50 уникальным мини-играм, в которые регулярно добавляется свежий контент, чтобы игра оставалась увлекательной.
+- **Образовательные фонды:** Занятия направлены на развитие ранних когнитивных навыков, включая базовую математику, логику, внимание и художественное творчество.
+- **Доступная навигация:** Простые и удобные сенсорные макеты, которые учащимся легко понять и использовать самостоятельно.
+- JoyJam: Центр расслабляющих мини-игр Добро пожаловать в JoyJam — специальную мобильную платформу, наполненную увлекательными обучающими мини-играми для учащихся!
+- JoyJam предлагает обширную коллекцию из более чем 50 забавных мини-игр, предназначенных для развлечения и поддержки раннего развития пользователей.
 
 ## Как установить
 
